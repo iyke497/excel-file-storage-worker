@@ -1,0 +1,17 @@
+name = "imgbb-uploader"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "UPLOAD_KV"
+id = "d207bdf8f2d9400199b7c3dbde88ba69"
+preview_id = "cb4065269ebf474da4283bb59a10ab11"
+
+[[r2_buckets]]
+binding = "UPLOAD_BUCKET"
+bucket_name = "imgbb-uploads"
+
+[observability]
+enabled = true
+head_sampling_rate = 1
